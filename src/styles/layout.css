@@ -1,0 +1,35 @@
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+@media (min-width: 768px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(circle at top, #1f2933 0, #020617 55%);
+  }
+
+  .app-container {
+    margin-top: 40px;
+    width: 420px;
+    min-height: 640px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  }
+}
+
+
+@media (max-width: 360px) {
+  .header {
+    padding-inline: 8px;
+  }
+
+  .main-content {
+    padding-inline: 8px;
+  }
+}

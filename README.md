@@ -55,7 +55,7 @@ npm run dev
 Abre `http://localhost:5173`
 
 
-**Link de despliegue:** [Link] ()
+**Link de despliegue:** [Link] (https://jolly-scone-3b7f5c.netlify.app/)
 
 ## Tecnologías
 ```
@@ -64,6 +64,7 @@ React 18 | Vite 5 | JavaScript ES6+ | CSS3 | localStorage API
 
 ---
 
+```
 ** Equipo:** Dania Marquez, José Hernández, Alejandro García 
 ** Entrega:** 15 Febrero 2026  
 ** UTCH - Organización de Carpetas Framework**
